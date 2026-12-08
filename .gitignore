@@ -1,0 +1,12 @@
+node_modules/
+dist/
+venv/
+__pycache__/
+*.session
+*.session-journal
+.env
+report.json
+backend/static/
+.DS_Store
+
+*.tsbuildinfo

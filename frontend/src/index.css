@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 210 30% 8%;
+  --panel: 209 30% 13%;
+  --panel2: 208 30% 17%;
+  --line: 208 25% 24%;
+  --text: 210 30% 94%;
+  --muted: 208 15% 62%;
+  --accent: 205 78% 61%;
+  --accent2: 155 55% 61%;
+  --warn: 32 75% 61%;
+  --bad: 0 70% 66%;
+}
+
+:root.light {
+  --bg: 210 30% 97%;
+  --panel: 0 0% 100%;
+  --panel2: 210 25% 95%;
+  --line: 210 20% 86%;
+  --text: 210 30% 14%;
+  --muted: 210 10% 42%;
+  --accent: 205 78% 46%;
+  --accent2: 155 50% 40%;
+  --warn: 32 75% 45%;
+  --bad: 0 65% 52%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: hsl(var(--bg));
+  color: hsl(var(--text));
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade {
+  animation: fade 0.25s ease;
+}
